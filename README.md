@@ -140,4 +140,74 @@ I build systems that combine hardware, software and AI to solve real-world engin
 
 ---
 
-## 🏆 ACHIEVEMENTS & RECOGN
+## 🏆 ACHIEVEMENTS & RECOGNITION
+
+| Achievement | Recognition |
+|---|---|
+| Niral Thiruvizha 3.0 | 🏅 Top 100 Selection |
+| Thinqathon – MCE 2025 | 🥇 First Place |
+| Nexora | 🥇 First Place |
+| Startup Mangai 1.0 | 🥉 Third Place |
+| Hybrid AI BMS Research | 📄 NIT Puducherry, 2026 |
+
+---
+
+## 💼 PROFESSIONAL EXPERIENCE
+
+### AI/ML Intern — Quantanics Tech Serv Ltd.
+
+📅 July 2025 – September 2025
+
+- Worked with Python-based AI and Machine Learning applications.
+- Explored data processing and ML model development.
+- Gained practical exposure to AI implementation and development workflows.
+
+---
+
+## 📊 GITHUB STATISTICS
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mani-2403&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mani-2403&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img width="70%" src="https://streak-stats.demolab.com?user=mani-2403&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 📈 CONTRIBUTION ACTIVITY
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mani-2403&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+
+</div>
+
+---
+
+## 🌐 CONNECT WITH ME
+
+<div align="center">
+
+<a href="https://github.com/mani-2403">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 🚀 NEURAL NEXUS
+
+**Building Intelligent Systems. Engineering Real-World Solutions.**
+
+<img src="https://komarev.com/ghpvc/?username=mani-2403&label=PROFILE%20VIEWS&color=0078D7&style=for-the-badge" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:0066CC,100:00D4FF&height=100&section=footer" width="100%" />
+
+</div>

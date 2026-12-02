@@ -156,25 +156,6 @@ Autonomous chess assistant combining neural board evaluation with classical game
 
 ---
 
-## 📊 TELEMETRY & GITHUB ANALYTICS
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mani-2403&show_icons=true&bg_color=0D1117&title_color=00F0FF&icon_color=00F0FF&text_color=C9D1D9&border_color=1F2937&rank_icon=github" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mani-2403&layout=compact&bg_color=0D1117&title_color=00F0FF&text_color=C9D1D9&border_color=1F2937" />
-
-<br/>
-
-<img width="72%" src="https://streak-stats.demolab.com?user=mani-2403&background=0D1117&border=1F2937&stroke=1F2937&ring=00F0FF&fire=00F0FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00F0FF&sideLabels=C9D1D9&dates=8B949E" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mani-2403&bg_color=0D1117&color=00F0FF&line=0066CC&point=00F0FF&area=true&area_color=00F0FF&border_color=1F2937" width="100%" />
-
-</div>
-
----
-
 <div align="center">
 
 ### ⚡ NEURAL NEXUS
